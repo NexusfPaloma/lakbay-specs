@@ -64,7 +64,7 @@ Every endpoint in `lakbay-api` must return the standard JSON envelope. Clients (
 
 ## 3. How to Add a New Endpoint
 
-1. **Update Specs First:** Add the proposed contract to `lakbay-specs` (see [`04_CHANGE_RULES.md`](file:///c:/Users/nexus/Documents/lakbay-ecosystem/lakbay-specs/skills/04_CHANGE_RULES.md) Lockstep Set 2).
+1. **Update Specs First:** Add the proposed contract to `lakbay-specs` (see [`04_CHANGE_RULES.md`](file:///c:/Users/nexus/Documents/lakbay-ecosystem/lakbay-specs/development/skills/04_CHANGE_RULES.md) Lockstep Set 2).
 2. **Define Validation Schema:** Create Zod schema in `lakbay-api/src/schemas/<feature>.ts`.
    - *Miss → Unsanitized inputs reach database queries.*
 3. **Implement Controller:** Add handler in `lakbay-api/src/routes/v1/<feature>.ts`.

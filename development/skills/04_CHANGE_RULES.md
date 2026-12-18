@@ -12,7 +12,7 @@ A lockstep set is a collection of files across different repositories or modules
 
 ### Lockstep Set 1: User Roles and Permission Hierarchy
 When adding, modifying, or deprecating a user level or permission tier:
-1. `lakbay-specs/business-logic-v1.0.md` (Authority table)
+1. `lakbay-specs/analysis/business-logic-v1.0.md` (Authority table)
 2. `lakbay-api/src/types/auth.ts` (`enum UserLevel { SYSTEM_ADMIN, ADMIN, MODERATOR, CONTRIBUTOR, GUEST }`)
 3. `lakbay-api/src/middleware/rbac.ts` (Route access gates)
 4. `lakbay-web/src/types/auth.ts` (Navigation & component visibility)
@@ -21,7 +21,7 @@ When adding, modifying, or deprecating a user level or permission tier:
 
 ### Lockstep Set 2: API Contract and Response Envelope
 When modifying API request schemas or standard JSON response envelopes:
-1. `lakbay-specs/skills/08_API.md` (Specification contract)
+1. `lakbay-specs/development/skills/08_API.md` (Specification contract)
 2. `lakbay-api/src/types/envelope.ts` (API response serializer)
 3. `lakbay-web/src/services/apiClient.ts` (Web Axios/Fetch interceptor)
 4. `lakbay-android/app/src/main/java/org/lakbay/data/remote/ApiResponse.kt` (Retrofit Gson/Moshi converter)
@@ -29,14 +29,14 @@ When modifying API request schemas or standard JSON response envelopes:
 
 ### Lockstep Set 3: Data Privacy Act Retention & Aggregation Policies
 When altering location retention duration or geo-spatial aggregation precision:
-1. `lakbay-specs/business-logic-v1.0.md` (Required Solution Layers, Section 39)
+1. `lakbay-specs/analysis/business-logic-v1.0.md` (Required Solution Layers, Section 39)
 2. `lakbay-api/src/middleware/privacyScrubber.ts` (GPS precision truncation & retention TTL worker)
 3. `lakbay-web/src/components/RegulatoryComplianceView.tsx` (Compliance threshold reporting)
 - *Miss → Fine or legal sanction under Philippine National Privacy Commission (NPC) for non-compliant PII retention.*
 
 ### Lockstep Set 4: Ecosystem Release Tags & Versioning
 When bumping weekly release tags or maintenance branches:
-1. `lakbay-specs/git-guidelines.md` (Tag derivation tables)
+1. `lakbay-specs/development/git-guidelines.md` (Tag derivation tables)
 2. `lakbay-api/package.json` (`version`)
 3. `lakbay-web/package.json` (`version`)
 4. `lakbay-android/app/build.gradle.kts` (`versionName` & `versionCode`)

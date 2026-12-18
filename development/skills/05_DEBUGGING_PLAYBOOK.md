@@ -47,7 +47,7 @@
   SET request.jwt.claim.sub = '00000000-0000-0000-0000-000000000001';
   SELECT * FROM compliance_audit_logs;
   ```
-- **Remediation:** Re-verify role assignments in `lakbay-specs/business-logic-v1.0.md` against DB seed.
+- **Remediation:** Re-verify role assignments in `lakbay-specs/analysis/business-logic-v1.0.md` against DB seed.
 
 ### Symptom: `ERR_DPA_LOCATION_UNAGGREGATED` (422 Unprocessable Entity)
 - **Exact Message:** `"Payload rejected: raw GPS coordinates violate spatial aggregation threshold (DPA 2012)"`

@@ -63,7 +63,7 @@ Lakbay is a multi-tier regulatory and transit platform designed for the Philippi
 ### B. Regulatory Compliance & Data Privacy Flow
 1. **Event Dispatch:** Client submits transit telemetry or operator reports.
 2. **Mediation:** `lakbay-api` intercepts the payload.
-3. **Privacy Sanitization:** Under the Philippine Data Privacy Act of 2012, raw location trails are stripped of individual identifiers and bucketed into spatial-temporal aggregates (see [`09_SECURITY.md`](file:///c:/Users/nexus/Documents/lakbay-ecosystem/lakbay-specs/skills/09_SECURITY.md)).
+3. **Privacy Sanitization:** Under the Philippine Data Privacy Act of 2012, raw location trails are stripped of individual identifiers and bucketed into spatial-temporal aggregates (see [`09_SECURITY.md`](file:///c:/Users/nexus/Documents/lakbay-ecosystem/lakbay-specs/development/skills/09_SECURITY.md)).
 4. **Audit Trail:** Regulatory audit logs are written synchronously to `compliance_audit_logs`.
 5. **Persistence:** Sanitized records are written to PostgreSQL.
 
@@ -87,7 +87,7 @@ Lakbay is a multi-tier regulatory and transit platform designed for the Philippi
 - **Context:** Lakbay consists of Android, Web, Backend, and Governance layers with separate release cadences.
 - **Choice:** Maintain four discrete git repositories (`lakbay-specs`, `lakbay-api`, `lakbay-android`, `lakbay-web`) sharing a unified git and versioning standard.
 - **Alternatives:** Monorepo with Lerna/Turborepo; monolithic backend with bundled static assets.
-- **Consequences:** Requires strict lockstep discipline across repos (see [`04_CHANGE_RULES.md`](file:///c:/Users/nexus/Documents/lakbay-ecosystem/lakbay-specs/skills/04_CHANGE_RULES.md)) and atomic version tagging.
+- **Consequences:** Requires strict lockstep discipline across repos (see [`04_CHANGE_RULES.md`](file:///c:/Users/nexus/Documents/lakbay-ecosystem/lakbay-specs/development/skills/04_CHANGE_RULES.md)) and atomic version tagging.
 
 ### Decision: Dedicated Mediation API (`lakbay-api`) over Direct BaaS (2026-11-17, Nexus Paloma)
 - **Status:** Accepted
@@ -110,5 +110,5 @@ Lakbay is a multi-tier regulatory and transit platform designed for the Philippi
 | Rank | Debt Item | Risk Impact | Remediation Plan |
 |---|---|---|---|
 | **1** | Greenfield Client Implementations | High: `lakbay-android` and `lakbay-web` lack full application scaffolding. | Scaffold initial app modules following contracts in `lakbay-specs`. |
-| **2** | API Middleware Stubs | High: `lakbay-api` requires concrete route handlers and Fastify plugin integration. | Implement `/v1/` routes according to [`08_API.md`](file:///c:/Users/nexus/Documents/lakbay-ecosystem/lakbay-specs/skills/08_API.md). |
+| **2** | API Middleware Stubs | High: `lakbay-api` requires concrete route handlers and Fastify plugin integration. | Implement `/v1/` routes according to [`08_API.md`](file:///c:/Users/nexus/Documents/lakbay-ecosystem/lakbay-specs/development/skills/08_API.md). |
 | **3** | Automated Cross-Repo CI Contract Tests | Medium: Contract breaks between API and clients are not currently blocked by CI. | Add GitHub Actions matrix to test API OpenAPI schemas against client models. |

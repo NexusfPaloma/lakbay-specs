@@ -18,15 +18,22 @@ lakbay-ecosystem/
 ├── lakbay-specs/                      # Repository: Ecosystem specifications & contracts
 │   ├── .git/
 │   ├── AGENTS.md                      # Spec repo summary instructions
-│   ├── business-logic-v1.0.md         # Baseline functional requirements & role definitions
-│   ├── git-guidelines.md              # Unified commit convention & versioning standard
-│   ├── sense-making.md                # Environmental scanning methodology & criteria
-│   ├── planning/
+│   ├── planning/                      # MVP scope & environmental scanning
+│   │   ├── sense-making.md            # Environmental scanning methodology & criteria
 │   │   └── sense-making.csv           # PESTLE environmental scan data findings
-│   └── skills/                        # Institutional engineering knowledge library (00–16)
-│       ├── 00_INDEX.md
-│       ├── INBOX.md
-│       └── [01–16]_*.md
+│   ├── analysis/                      # Business logic & use cases
+│   │   └── business-logic-v1.0.md     # Baseline functional requirements & role definitions
+│   ├── design/                        # Architecture, schema, API, UI/UX, security
+│   │   └── db-design-choices.md       # Offline-first database design rationale
+│   ├── development/                   # Migrations, guides, git rules
+│   │   ├── git-guidelines.md          # Unified commit convention & versioning standard
+│   │   └── skills/                    # Institutional engineering knowledge library (00–16)
+│   │       ├── 00_INDEX.md
+│   │       ├── INBOX.md
+│   │       └── [01–16]_*.md
+│   ├── deployment/                    # Environments & releases
+│   ├── testing/                       # Test cases & audits
+│   └── maintenance/                   # Handoff & glossary
 │
 ├── lakbay-api/                        # Repository: Backend API gateway & mediator
 │   ├── .git/
@@ -86,7 +93,7 @@ lakbay-ecosystem/
 ## 3. Structural Naming Conventions
 
 ### File & Directory Conventions
-- **`lakbay-specs/skills/`:** Every document must use the two-digit padded prefix followed by uppercase topic: `NN_TOPIC.md` (e.g., `01_ARCHITECTURE.md`, `14_DEVELOPER_WORKFLOWS.md`).
+- **`lakbay-specs/development/skills/`:** Every document must use the two-digit padded prefix followed by uppercase topic: `NN_TOPIC.md` (e.g., `01_ARCHITECTURE.md`, `14_DEVELOPER_WORKFLOWS.md`).
 - **TypeScript / JavaScript:**
   - Files: camelCase for utilities (`tokenValidator.ts`), PascalCase for React components (`ComplianceDashboard.tsx`).
   - Directories: lowercase kebab-case (`auth-guard/`, `audit-logger/`).

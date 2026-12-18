@@ -22,7 +22,7 @@ Deployments must follow this sequential ordering to avoid runtime contract incom
 
 ## 2. Maturity-Based Branching Model
 
-Per `lakbay-specs/git-guidelines.md`:
+Per `lakbay-specs/development/git-guidelines.md`:
 ```
 main (Development) ──> beta (QA / System Testing) ──> release (Integration / RC) ──> Production
 ```

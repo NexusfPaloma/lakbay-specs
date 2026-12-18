@@ -23,8 +23,8 @@
 ## 2. Recipe: Adding a New Feature Across Repositories
 
 1. **Step 1 — Define Specification (`lakbay-specs`):**
-   - Document new functional behavior in `lakbay-specs/business-logic-v1.x.md`.
-   - Update lockstep sets in `lakbay-specs/skills/04_CHANGE_RULES.md`.
+   - Document new functional behavior in `lakbay-specs/analysis/business-logic-v1.x.md`.
+   - Update lockstep sets in `lakbay-specs/development/skills/04_CHANGE_RULES.md`.
 2. **Step 2 — Implement & Test API Endpoint (`lakbay-api`):**
    - Add route, validation schema, and unit tests.
    - Run `pnpm test` and `pnpm typecheck`.
@@ -47,4 +47,4 @@
    - `lakbay-web`: `git tag -a WCN.01.0.001 -m "Weekly release 001"`
    - `lakbay-android`: `git tag -a ACN.01.0.001 -m "Weekly release 001"`
 
-*Found something confusing or surprising during setup? Add an entry to [`INBOX.md`](file:///c:/Users/nexus/Documents/lakbay-ecosystem/lakbay-specs/skills/INBOX.md).*
+*Found something confusing or surprising during setup? Add an entry to [`INBOX.md`](file:///c:/Users/nexus/Documents/lakbay-ecosystem/lakbay-specs/development/skills/INBOX.md).*
